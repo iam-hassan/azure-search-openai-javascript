@@ -1,3 +1,8 @@
+<!-- curated-import -->
+> **Curated import:** Originally created by [@Azure-Samples](https://github.com/Azure-Samples) in [Azure-Samples/azure-search-openai-javascript](https://github.com/Azure-Samples/azure-search-openai-javascript). Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 # ChatGPT + Enterprise data with Azure OpenAI and Azure AI Search
 
 ## Table of Contents
